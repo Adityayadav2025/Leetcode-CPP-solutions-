@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0503-next-greater-element-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0455-assign-cookies](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0875-koko-eating-bananas](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0875-koko-eating-bananas) |
@@ -361,4 +363,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
