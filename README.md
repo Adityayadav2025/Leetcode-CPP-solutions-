@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0128-longest-consecutive-sequence) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0055-jump-game) |
 | [0198-house-robber](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0198-house-robber) |
 | [0410-split-array-largest-sum](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0410-split-array-largest-sum) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0455-assign-cookies) |
