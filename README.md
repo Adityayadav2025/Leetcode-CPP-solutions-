@@ -372,4 +372,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0503-next-greater-element-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
