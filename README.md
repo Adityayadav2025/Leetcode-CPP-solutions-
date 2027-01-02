@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0496-next-greater-element-i) |
 | [1331-rank-transform-of-an-array](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/1331-rank-transform-of-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0125-valid-palindrome) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/Adityayadav2025/Leetcode-CPP-solutions-/tree/master/3498-reverse-degree-of-a-string) |
